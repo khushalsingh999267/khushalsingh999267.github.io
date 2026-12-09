@@ -1,0 +1,4 @@
+site_id,site_name,city,country,latitude,longitude,n_samples,first_sample_date,last_sample_date
+DEMO-RIVERSIDE,Riverside municipal WWTP (synthetic),Riverside,Demoland,55.68,12.57,4,2025-01-15,2025-04-15
+DEMO-HOSPITAL,Hospital effluent (synthetic),Riverside,Demoland,55.7,12.55,4,2025-01-15,2025-04-15
+DEMO-HARBOUR,Harbour city inlet (synthetic),Harbour City,Demoland,54.32,10.13,4,2025-01-15,2025-04-15
