@@ -3,11 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Khushal Singh — Genomic Data Scientist</title>
+    <title>Khushal Singh — Bioinformatics Engineer &amp; Data Engineer</title>
+    <meta name="description" content="Khushal Singh, bioinformatics engineer and data engineer in Leeds, UK. Reproducible Snakemake and Nextflow pipelines, AMR metagenomics, variant calling, RNA-seq and data platforms with PostgreSQL, dbt and Dagster.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://khushalsingh999267.github.io/">
+    <meta property="og:title" content="Khushal Singh — Bioinformatics Engineer &amp; Data Engineer">
+    <meta property="og:description" content="Reproducible genomics pipelines and the data platforms behind them. MSc Precision Medicine (Genomic Data Science), University of Leeds.">
+    <meta property="og:image" content="https://khushalsingh999267.github.io/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="js/gsap.min.js"></script>
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -638,6 +645,7 @@
         .bar-meta { display: flex; justify-content: space-between; }
         .bar-name { font-family: var(--mono); font-size: 0.7rem; font-weight: 500; color: rgba(200,225,210,0.9); }
         .bar-pct  { font-family: var(--mono); font-size: 0.62rem; color: rgba(52,211,153,0.9); }
+        .bar-used { font-family: var(--mono); font-size: 0.62rem; color: rgba(52,211,153,0.85); }
         .bar-track { height: 3px; background: rgba(255,255,255,0.06); border-radius: 9999px; overflow: hidden; }
         .bar-fill {
             height: 100%;
@@ -1024,6 +1032,10 @@
             .curated-row .proj-item:nth-child(3) { display: flex; margin-top: 0; }
             .archive-grid-bot { grid-template-columns: 1fr; }
             nav .nav-links { display: none; }
+            .hero-left { width: 100%; max-width: none; padding: 7rem 1.25rem 3rem; }
+            .hero-right { opacity: 0.35; width: 100%; }
+            .hero-title { font-size: clamp(3rem, 15vw, 4.5rem); }
+            .proj-card, .proj-card.flip { grid-template-columns: 1fr; }
             footer { flex-direction: column; gap: 0.6rem; text-align: center; padding: 1.5rem; }
         }
     </style>
@@ -1038,14 +1050,17 @@
 
 <!-- ═══ NAV ═══ -->
 <nav>
-    <a href="#" class="nav-logo">K.<em>Singh</em></a>
+    <a href="#about" class="nav-logo">K.<em>Singh</em></a>
+    <span class="nav-status" title="Open to bioinformatics and data engineering roles"><span class="nav-status-dot"></span>Open to roles</span>
     <ul class="nav-links">
-        <li><a href="#research">Research</a></li>
-        <li><a href="#process">Process</a></li>
+        <li><a href="#lab">Lab</a></li>
+        <li><a href="#sandbox">Sandbox</a></li>
+        <li><a href="#blog">GitHub</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#research">Projects</a></li>
         <li><a href="#contact">Contact</a></li>
     </ul>
-    <a href="cvs/Khushal-CV.pdf" target="_blank" class="nav-cta">Resume</a>
+    <a href="cvs/Khushal_Singh_CV.pdf" target="_blank" class="nav-cta">Resume</a>
 </nav>
 
 <!-- ═══ HERO ═══ -->
@@ -1053,7 +1068,7 @@
     <div class="hero-left">
         <div class="hero-eyebrow">
             <div class="hero-eyebrow-dot"></div>
-            Genomic Data Scientist &amp; Data Engineer
+            Bioinformatics Engineer &amp; Data Engineer
         </div>
 
         <h1 class="hero-title">
@@ -1062,33 +1077,35 @@
         </h1>
 
         <p class="hero-sub">
-            <strong id="roleText">AMR Surveillance</strong> &nbsp;·&nbsp; Leeds, UK
+            <strong id="roleText">Bioinformatics Engineering</strong> &nbsp;·&nbsp; Leeds, UK
         </p>
 
         <p class="hero-bio">
-            Genomic Data Scientist with a foundation in Microbial Biotechnology and cloud-scale data engineering.
-            I build containerised Snakemake workflows and GCP-deployed pipelines to move from raw sequencing reads
-            to actionable public-health insights — specialising in metagenomic AMR surveillance,
-            resistome dynamics, and precision medicine.
+            I build reproducible, tested pipelines that turn raw sequencing reads into results people can trust,
+            and the data platforms that keep those results tracked and queryable. Snakemake, Nextflow and Slurm
+            on the genomics side; PostgreSQL, dbt, Dagster, Airflow and PySpark on the data side.
+            MSc Precision Medicine (Genomic Data Science), University of Leeds, and published in AMR genomic surveillance.
         </p>
 
         <div class="hero-actions">
-            <a href="#research" class="btn-primary">View Research →</a>
-            <a href="cvs/Khushal-CV.pdf" target="_blank" class="btn-ghost">Download CV ↗</a>
+            <a href="#lab" class="btn-primary">Explore the Pipelines →</a>
+            <a href="https://github.com/khushalsingh999267" target="_blank" rel="noopener" class="btn-ghost">Inspect GitHub ↗</a>
         </div>
 
         <div class="hero-socials">
+            <a href="https://github.com/khushalsingh999267" target="_blank" rel="noopener" class="social-link">GitHub</a>
+            <div class="social-sep"></div>
             <a href="https://www.linkedin.com/in/khushal99" target="_blank" class="social-link">LinkedIn</a>
             <div class="social-sep"></div>
-            <a href="mailto:khushalsing.2209@gmail.com" class="social-link">Email</a>
+            <a href="mailto:khushalsingh.2209@gmail.com" class="social-link">Email</a>
             <div class="social-sep"></div>
             <a href="tel:+447823599646" class="social-link">+44 7823 599 646</a>
         </div>
     </div>
 
     <div class="hero-right">
-        <video class="hero-video" autoplay muted loop playsinline>
-            <source src="DNA_base_pairs_202603291919.mp4" type="video/mp4">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="hero_poster.webp">
+            <source src="hero_dna.mp4" type="video/mp4">
         </video>
     </div>
 </section>
@@ -1097,12 +1114,12 @@
 <div class="stats-strip reveal">
     <div class="stats-inner">
         <div class="stat">
-            <div class="stat-val"><em>3</em>+</div>
-            <div class="stat-lbl">Years in Data & Genomics</div>
+            <div class="stat-val"><em>95.0</em>%</div>
+            <div class="stat-lbl">SNV F1 vs GIAB Truth Set</div>
         </div>
         <div class="stat">
             <div class="stat-val">186</div>
-            <div class="stat-lbl">Longitudinal Samples Processed</div>
+            <div class="stat-lbl">Longitudinal Samples in Cohort</div>
         </div>
         <div class="stat">
             <div class="stat-val">1</div>
@@ -1110,7 +1127,7 @@
         </div>
         <div class="stat">
             <div class="stat-val"><em>45</em>%</div>
-            <div class="stat-lbl">Pipeline Efficiency Gained</div>
+            <div class="stat-lbl">Less Manual Data Prep (ETL)</div>
         </div>
     </div>
 </div>
@@ -1154,6 +1171,100 @@
     50% { stroke-dasharray: 500 500; transform: scale3d(1.1, 0.9, 1.2) rotate(45deg); opacity:1; }
     100% { stroke-dasharray: 800 200; stroke-dashoffset: -400; transform: scale3d(0.8, 1.3, 0.9) rotate(90deg) translateZ(50px); opacity:0.8; }
 }
+
+
+/* ── INTERACTIVE LAB ── */
+.lab { border: 1px solid var(--border); border-radius: 20px; background: var(--bg-card, #0e0e0e); overflow: hidden; }
+.lab-tabs { display: flex; gap: 0.4rem; padding: 1rem 1.25rem; border-bottom: 1px solid var(--border); flex-wrap: wrap; }
+.lab-tab { font-family: var(--font); font-size: 0.8rem; font-weight: 600; color: var(--ts); background: transparent; border: 1px solid var(--border); border-radius: 9999px; padding: 0.5rem 1rem; cursor: pointer; transition: all 0.2s var(--ease); }
+.lab-tab:hover { color: var(--tp); border-color: var(--border-h); }
+.lab-tab.active { color: var(--bg); background: var(--tp); border-color: var(--tp); }
+.lab-body { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); min-height: 430px; }
+.lab-flow { list-style: none; padding: 1.5rem 1.25rem; display: flex; flex-direction: column; gap: 0; border-right: 1px solid var(--border); counter-reset: none; }
+.lab-flow li { position: relative; padding-left: 1.6rem; }
+.lab-flow li::before { content: ''; position: absolute; left: 0.45rem; top: 0; bottom: 0; width: 1px; background: var(--border-h); }
+.lab-flow li:first-child::before { top: 50%; }
+.lab-flow li:last-child::before { bottom: 50%; }
+.lab-node { width: 100%; display: flex; align-items: center; gap: 0.9rem; text-align: left; background: transparent; border: 1px solid transparent; border-radius: 12px; padding: 0.6rem 0.8rem; margin: 0.15rem 0; cursor: pointer; color: var(--ts); font-family: var(--font); transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease; }
+.lab-node::before { content: ''; position: absolute; left: 0.2rem; width: 9px; height: 9px; border-radius: 50%; background: var(--bg); border: 1px solid var(--border-h); transition: all 0.2s ease; }
+.lab-node:hover { color: var(--tp); background: rgba(255,255,255,0.03); }
+.lab-node.active { color: var(--tp); border-color: rgba(16,185,129,0.35); background: rgba(16,185,129,0.06); }
+.lab-node.active::before { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 10px rgba(16,185,129,0.6); }
+.lab-node-num { font-family: var(--mono); font-size: 0.68rem; color: var(--tm); min-width: 1.4rem; }
+.lab-node-name { font-size: 0.92rem; font-weight: 600; }
+.lab-node-tools { margin-left: auto; font-family: var(--mono); font-size: 0.66rem; color: var(--tm); text-align: right; }
+.lab-detail { padding: 2rem 2rem; display: flex; flex-direction: column; gap: 1.1rem; }
+.lab-detail-step { font-family: var(--mono); font-size: 0.7rem; color: var(--accent); letter-spacing: 0.08em; text-transform: uppercase; }
+.lab-detail h3 { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; color: var(--tp); }
+.lab-detail p { font-size: 0.9rem; color: var(--ts); line-height: 1.7; max-width: 52ch; }
+.lab-kv { display: grid; grid-template-columns: 7.5rem 1fr; gap: 0.6rem 1rem; font-size: 0.84rem; border-top: 1px solid var(--border); padding-top: 1rem; }
+.lab-kv dt { font-family: var(--mono); font-size: 0.68rem; color: var(--tm); text-transform: uppercase; letter-spacing: 0.06em; padding-top: 0.15rem; }
+.lab-kv dd { color: var(--tp); line-height: 1.55; }
+.lab-kv dd.metric { font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 600; }
+.lab-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 1rem 1.25rem; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--ts); }
+.lab-foot a { color: var(--tp); font-weight: 600; text-decoration: none; }
+.lab-foot a:hover { color: var(--accent); }
+@media (max-width: 860px) {
+    .lab-body { grid-template-columns: 1fr; }
+    .lab-flow { border-right: none; border-bottom: 1px solid var(--border); }
+    .lab-node-tools { display: none; }
+    .lab-detail { padding: 1.5rem 1.25rem; }
+}
+/* nav status */
+.nav-status { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.7rem; font-weight: 600; color: var(--accent); margin-right: 1rem; white-space: nowrap; }
+.nav-status-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 8px var(--accent); }
+@media (max-width: 900px) { .nav-status { display: none; } }
+/* GitHub freshness on tiles */
+.bento-fresh { font-family: var(--mono); font-size: 0.62rem; color: var(--accent); opacity: 0.85; }
+/* copy email */
+.copy-btn { margin-left: auto; font-family: var(--mono); font-size: 0.68rem; color: var(--ts); background: transparent; border: 1px solid var(--border); border-radius: 9999px; padding: 0.25rem 0.7rem; cursor: pointer; transition: all 0.2s ease; }
+.copy-btn:hover { color: var(--tp); border-color: var(--border-h); }
+.copy-btn.copied { color: var(--bg); background: var(--accent); border-color: var(--accent); transform: scale(1.04); }
+.cl-row { display: flex; align-items: center; gap: 0.75rem; }
+.cl-row .cl { flex: 1; }
+/* accessibility */
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
+    .reveal { opacity: 1 !important; transform: none !important; filter: none !important; }
+}
+
+
+/* ── SANDBOXES ── */
+.lab-tabs { display: flex; flex-direction: column; gap: 0.9rem; padding: 1.1rem 1.25rem; border-bottom: 1px solid var(--border); }
+.lab-group { display: flex; flex-direction: column; gap: 0.45rem; }
+.lab-group-name { font-family: var(--mono); font-size: 0.66rem; color: var(--ts); letter-spacing: 0.06em; }
+@media (max-width: 600px) { .lab-group-tabs { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x proximity; } .lab-group-tabs .lab-tab { flex: none; scroll-snap-align: start; } .sb { padding: 1.1rem; } .sb-igv, .sb-igv-empty { min-height: 440px; height: auto; } }
+.lab-group-tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.sb { border: 1px solid var(--border); border-radius: 20px; background: var(--bg-card, #0e0e0e); padding: 1.5rem; margin-bottom: 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+.sb-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1.5rem; flex-wrap: wrap; }
+.sb-head > div { flex: 1 1 420px; min-width: 0; }
+.sb-title { font-size: 1.3rem; font-weight: 700; color: var(--tp); letter-spacing: -0.02em; margin-bottom: 0.4rem; }
+.sb-desc { font-size: 0.86rem; color: var(--ts); line-height: 1.65; max-width: 70ch; }
+.sb-btn { border: none; cursor: pointer; white-space: nowrap; }
+.sb-btn:disabled { opacity: 0.45; cursor: default; transform: none; }
+.btn-ghost.sb-btn { border: 1px solid var(--border); }
+.sb-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.sb-chip { font-family: var(--font); font-size: 0.76rem; font-weight: 600; color: var(--ts); background: transparent; border: 1px solid var(--border); border-radius: 9999px; padding: 0.4rem 0.85rem; cursor: pointer; transition: all 0.2s ease; }
+.sb-chip:hover { color: var(--tp); border-color: var(--border-h); }
+.sb-chip.active { color: var(--bg); background: var(--accent); border-color: var(--accent); }
+.sb-sql { width: 100%; font-family: var(--mono); font-size: 0.8rem; line-height: 1.6; color: var(--tp); background: rgba(0,0,0,0.35); border: 1px solid var(--border); border-radius: 12px; padding: 1rem; resize: vertical; }
+.sb-sql:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+.sb-bar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.sb-status { font-size: 0.8rem; color: var(--ts); }
+.sb-out:empty { display: none; }
+.sb-meta { font-family: var(--mono); font-size: 0.7rem; color: var(--accent); margin-bottom: 0.5rem; }
+.sb-table-wrap { overflow-x: auto; max-height: 360px; overflow-y: auto; border: 1px solid var(--border); border-radius: 12px; }
+.sb-table { border-collapse: collapse; width: 100%; font-size: 0.78rem; }
+.sb-table th { position: sticky; top: 0; background: #151515; text-align: left; font-family: var(--mono); font-size: 0.68rem; font-weight: 500; color: var(--ts); padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.sb-table td { padding: 0.45rem 0.8rem; border-bottom: 1px solid var(--border); color: var(--tp); white-space: nowrap; }
+.sb-table td.num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--mono); font-size: 0.74rem; }
+.sb-error { font-family: var(--mono); font-size: 0.76rem; color: #fca5a5; background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.25); border-radius: 12px; padding: 0.8rem 1rem; white-space: pre-wrap; }
+.sb-foot { font-size: 0.74rem; color: var(--tm); line-height: 1.6; }
+.sb-foot a { color: var(--ts); }
+.sb-note { font-size: 0.84rem; color: var(--ts); line-height: 1.6; min-height: 2.7em; max-width: 80ch; }
+.sb-igv { min-height: 520px; border: 1px solid var(--border); border-radius: 12px; background: #fff; overflow: hidden; }
+.sb-igv-empty { height: 520px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 1rem; color: #555; font-size: 0.85rem; background: #f4f4f2; }
 
 /* Taste-Skill Bento Sliding Tiles */
 .blog-bento-wrapper {
@@ -1231,13 +1342,21 @@
 }
 @keyframes shimmer { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
 .bento-meta {
-    font-family: var(--font-mono, monospace);
-    font-size: 0.85rem;
+    font-family: var(--mono, monospace);
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    gap: 1rem;
     color: #64748b;
     display: flex;
     justify-content: space-between;
 }
-.bento-title-box { display: flex; flex-direction: column; gap: 0.8rem; }
+.bento-title-box { display: flex; flex-direction: column; gap: 0.6rem; }
+a.bento-tile { text-decoration: none; color: inherit; }
+.bento-name { font-size: 1.05rem; font-weight: 700; color: var(--tp); letter-spacing: -0.02em; line-height: 1.3; }
+.bento-desc { font-size: 0.8rem; color: var(--ts); line-height: 1.6; }
+.bento-big { font-family: var(--serif); font-style: italic; font-size: 2.6rem; line-height: 1; color: var(--accent); }
+.bento-meta span:last-child { color: var(--ts); }
+@media (prefers-reduced-motion: reduce) { .bento-track { animation: none !important; } }
 .bento-icon {
     width: 32px; height: 32px;
     border-radius: 8px;
@@ -1265,167 +1384,148 @@
 
     <!-- Taste-Skill Core UI Headers -->
     <div class="section-head reveal" style="text-align:center; max-width:800px; margin: 2rem auto 4rem auto;">
-        <div class="section-tag" style="margin:0 auto 1.5rem auto;">Thoughts & Ideas</div>
-        <h2 class="section-title">Notebook & <em>Discoveries.</em></h2>
-        <p class="section-sub" style="margin: 0 auto;">Ongoing research, technical documentation, and computational biology musings structured in a functional data-layout.</p>
+        <div class="section-tag" style="margin:0 auto 1.5rem auto;">Latest on GitHub</div>
+        <h2 class="section-title">Notebook & <em>Pipelines.</em></h2>
+        <p class="section-sub" style="margin: 0 auto;">Four recent open-source builds, each reproducible from one command and tested in CI. Hover to pause, click to open the repository.</p>
     </div>
 
     <!-- Perpetual Marquee Grid -->
     <div class="blog-bento-wrapper reveal">
         <div class="bento-track-group">
-            
-            <!-- Row 1: Sliding Right -->
+
+            <!-- Row 1: GitHub projects, sliding right (content duplicated for a seamless loop) -->
             <div class="bento-track right">
-                <!-- We duplicate content to ensure infinite seamless scrolling -->
                 <div style="display:flex; gap:1.5rem;">
-                    <!-- Tile 1 -->
-                    <div class="bento-tile">
-                        <div class="bento-icon">✦</div>
-                        <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 80%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 50%;"></div>
-                        </div>
-                        <div class="bento-meta"><span>DRAFT</span><span>// --</span></div>
-                    </div>
-                    <!-- Tile 2 -->
-                    <div class="bento-tile" style="width: 450px;">
-                        <div class="bento-icon">⚗</div>
-                        <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 90%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 65%;"></div>
-                        </div>
-                        <div class="bento-meta"><span>UPCOMING</span><span>// VOL. 01</span></div>
-                    </div>
-                    <!-- Tile 3 -->
-                    <div class="bento-tile">
+                    <a class="bento-tile" data-repo="amr-for-beginners" href="https://github.com/khushalsingh999267/amr-for-beginners" target="_blank" rel="noopener" style="width: 440px;">
                         <div class="bento-icon">⚡</div>
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 70%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 40%;"></div>
+                            <div class="bento-name">AMR for Beginners: Sewage Resistome Data Platform</div>
+                            <div class="bento-desc">Nextflow (fastp, KMA vs ~3,200 ResFinder genes) loading into PostgreSQL, modelled with dbt and orchestrated by Dagster.</div>
                         </div>
-                        <div class="bento-meta"><span>DATA PIPELINE</span><span>// --</span></div>
-                    </div>
-                    <!-- Tile 4 -->
-                    <div class="bento-tile" style="width: 400px;">
+                        <div class="bento-meta"><span>DATA ENGINEERING</span><span>Nextflow · dbt · Dagster</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="clinvar-snakemake-pipeline" href="https://github.com/khushalsingh999267/clinvar-snakemake-pipeline" target="_blank" rel="noopener" style="width: 440px;">
                         <div class="bento-icon">🧬</div>
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 85%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 60%;"></div>
+                            <div class="bento-name">Germline Variant Calling &amp; ClinVar Triage</div>
+                            <div class="bento-desc">FASTQ-to-report Snakemake pipeline on GIAB HG002: bwa-mem2, GATK and bcftools, hap.py benchmarking, ACMG-inspired triage.</div>
                         </div>
-                        <div class="bento-meta"><span>REVIEWS</span><span>// --</span></div>
-                    </div>
+                        <div class="bento-meta"><span>CLINICAL GENOMICS</span><span>Snakemake · GATK</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="chipseq-analysis-pipeline" href="https://github.com/khushalsingh999267/chipseq-analysis-pipeline" target="_blank" rel="noopener" style="width: 420px;">
+                        <div class="bento-icon">◒</div>
+                        <div class="bento-title-box">
+                            <div class="bento-name">ChIP-seq Analysis Pipeline (hg38)</div>
+                            <div class="bento-desc">Modular Snakemake workflow: Bowtie2, ENCODE blacklist filtering, MACS2 narrow or broad peaks, deepTools, ChIPseeker, DiffBind.</div>
+                        </div>
+                        <div class="bento-meta"><span>EPIGENOMICS</span><span>Snakemake · SLURM</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="transcriptomics-biomarker-pipeline" href="https://github.com/khushalsingh999267/transcriptomics-biomarker-pipeline" target="_blank" rel="noopener" style="width: 420px;">
+                        <div class="bento-icon">∆</div>
+                        <div class="bento-title-box">
+                            <div class="bento-name">Transcriptomic Biomarker Discovery</div>
+                            <div class="bento-desc">GEO download, PyDESeq2 with FDR control, PCA and volcano plots, then a Random Forest on the top 20 DE genes.</div>
+                        </div>
+                        <div class="bento-meta"><span>TRANSCRIPTOMICS</span><span>PyDESeq2 · scikit-learn</span></div>
+                    </a>
                 </div>
-                <!-- Duplicate for loop -->
-                <div style="display:flex; gap:1.5rem;">
-                    <div class="bento-tile">
-                        <div class="bento-icon">✦</div>
-                        <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 80%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 50%;"></div>
-                        </div>
-                        <div class="bento-meta"><span>DRAFT</span><span>// --</span></div>
-                    </div>
-                    <div class="bento-tile" style="width: 450px;">
-                        <div class="bento-icon">⚗</div>
-                        <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 90%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 65%;"></div>
-                        </div>
-                        <div class="bento-meta"><span>UPCOMING</span><span>// VOL. 01</span></div>
-                    </div>
-                    <div class="bento-tile">
+                <div style="display:flex; gap:1.5rem;" aria-hidden="true">
+                    <a class="bento-tile" data-repo="amr-for-beginners" href="https://github.com/khushalsingh999267/amr-for-beginners" target="_blank" tabindex="-1" rel="noopener" style="width: 440px;">
                         <div class="bento-icon">⚡</div>
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 70%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 40%;"></div>
+                            <div class="bento-name">AMR for Beginners: Sewage Resistome Data Platform</div>
+                            <div class="bento-desc">Nextflow (fastp, KMA vs ~3,200 ResFinder genes) loading into PostgreSQL, modelled with dbt and orchestrated by Dagster.</div>
                         </div>
-                        <div class="bento-meta"><span>DATA PIPELINE</span><span>// --</span></div>
-                    </div>
-                    <div class="bento-tile" style="width: 400px;">
+                        <div class="bento-meta"><span>DATA ENGINEERING</span><span>Nextflow · dbt · Dagster</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="clinvar-snakemake-pipeline" href="https://github.com/khushalsingh999267/clinvar-snakemake-pipeline" target="_blank" tabindex="-1" rel="noopener" style="width: 440px;">
                         <div class="bento-icon">🧬</div>
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 85%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 60%;"></div>
+                            <div class="bento-name">Germline Variant Calling &amp; ClinVar Triage</div>
+                            <div class="bento-desc">FASTQ-to-report Snakemake pipeline on GIAB HG002: bwa-mem2, GATK and bcftools, hap.py benchmarking, ACMG-inspired triage.</div>
                         </div>
-                        <div class="bento-meta"><span>REVIEWS</span><span>// --</span></div>
-                    </div>
+                        <div class="bento-meta"><span>CLINICAL GENOMICS</span><span>Snakemake · GATK</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="chipseq-analysis-pipeline" href="https://github.com/khushalsingh999267/chipseq-analysis-pipeline" target="_blank" tabindex="-1" rel="noopener" style="width: 420px;">
+                        <div class="bento-icon">◒</div>
+                        <div class="bento-title-box">
+                            <div class="bento-name">ChIP-seq Analysis Pipeline (hg38)</div>
+                            <div class="bento-desc">Modular Snakemake workflow: Bowtie2, ENCODE blacklist filtering, MACS2 narrow or broad peaks, deepTools, ChIPseeker, DiffBind.</div>
+                        </div>
+                        <div class="bento-meta"><span>EPIGENOMICS</span><span>Snakemake · SLURM</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="transcriptomics-biomarker-pipeline" href="https://github.com/khushalsingh999267/transcriptomics-biomarker-pipeline" target="_blank" tabindex="-1" rel="noopener" style="width: 420px;">
+                        <div class="bento-icon">∆</div>
+                        <div class="bento-title-box">
+                            <div class="bento-name">Transcriptomic Biomarker Discovery</div>
+                            <div class="bento-desc">GEO download, PyDESeq2 with FDR control, PCA and volcano plots, then a Random Forest on the top 20 DE genes.</div>
+                        </div>
+                        <div class="bento-meta"><span>TRANSCRIPTOMICS</span><span>PyDESeq2 · scikit-learn</span></div>
+                    </a>
                 </div>
             </div>
 
-            <!-- Row 2: Sliding Left -->
+            <!-- Row 2: headline results, sliding left -->
             <div class="bento-track left">
-                <div style="display:flex; gap:1.5rem; transform: translateX(-20%);">
-                    <!-- Tile 5 -->
-                    <div class="bento-tile" style="width: 320px;">
-                        <div class="bento-icon">◒</div>
+                <div style="display:flex; gap:1.5rem;">
+                    <a class="bento-tile" data-repo="clinvar-snakemake-pipeline" href="https://github.com/khushalsingh999267/clinvar-snakemake-pipeline" target="_blank" rel="noopener" style="width: 380px;">
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 75%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 45%;"></div>
+                            <div class="bento-big">95.0%</div>
+                            <div class="bento-desc">SNV F1 against the GIAB truth set at 11.8x depth, with 63 unit tests on the triage package.</div>
                         </div>
-                        <div class="bento-meta"><span>LOG</span><span>// --</span></div>
-                    </div>
-                    <!-- Tile 6 -->
-                    <div class="bento-tile" style="width: 480px;">
-                        <div class="bento-icon">⌘</div>
+                        <div class="bento-meta"><span>VARIANT CALLING</span><span>View repo ↗</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="amr-for-beginners" href="https://github.com/khushalsingh999267/amr-for-beginners" target="_blank" rel="noopener" style="width: 380px;">
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 95%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 80%;"></div>
+                            <div class="bento-big">~50</div>
+                            <div class="bento-desc">dbt tests plus 6 Dagster asset checks; recovers a planted carbapenemase trend end to end.</div>
                         </div>
-                        <div class="bento-meta"><span>ALGORITHM</span><span>// --</span></div>
-                    </div>
-                    <!-- Tile 7 -->
-                    <div class="bento-tile" style="width: 350px;">
-                        <div class="bento-icon">∞</div>
+                        <div class="bento-meta"><span>DATA QUALITY</span><span>View repo ↗</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="transcriptomics-biomarker-pipeline" href="https://github.com/khushalsingh999267/transcriptomics-biomarker-pipeline" target="_blank" rel="noopener" style="width: 380px;">
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 85%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 55%;"></div>
+                            <div class="bento-big">315 / 350</div>
+                            <div class="bento-desc">planted DE genes recovered, with leakage-safe 5-fold cross-validation for the classifier.</div>
                         </div>
-                        <div class="bento-meta"><span>SYSTEMS</span><span>// --</span></div>
-                    </div>
-                    <!-- Tile 8 -->
-                    <div class="bento-tile" style="width: 400px;">
-                        <div class="bento-icon">∆</div>
+                        <div class="bento-meta"><span>BIOMARKERS</span><span>View repo ↗</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="chipseq-analysis-pipeline" href="https://github.com/khushalsingh999267/chipseq-analysis-pipeline" target="_blank" rel="noopener" style="width: 380px;">
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 60%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 30%;"></div>
+                            <div class="bento-big">1 command</div>
+                            <div class="bento-desc">runs locally or on a SLURM cluster with pinned environments and a CI smoke test.</div>
                         </div>
-                        <div class="bento-meta"><span>MATH</span><span>// --</span></div>
-                    </div>
+                        <div class="bento-meta"><span>REPRODUCIBILITY</span><span>View repo ↗</span></div>
+                    </a>
                 </div>
-                <!-- Duplicate -->
-                <div style="display:flex; gap:1.5rem; transform: translateX(-20%);">
-                    <div class="bento-tile" style="width: 320px;">
-                        <div class="bento-icon">◒</div>
+                <div style="display:flex; gap:1.5rem;" aria-hidden="true">
+                    <a class="bento-tile" data-repo="clinvar-snakemake-pipeline" href="https://github.com/khushalsingh999267/clinvar-snakemake-pipeline" target="_blank" tabindex="-1" rel="noopener" style="width: 380px;">
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 75%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 45%;"></div>
+                            <div class="bento-big">95.0%</div>
+                            <div class="bento-desc">SNV F1 against the GIAB truth set at 11.8x depth, with 63 unit tests on the triage package.</div>
                         </div>
-                        <div class="bento-meta"><span>LOG</span><span>// --</span></div>
-                    </div>
-                    <div class="bento-tile" style="width: 480px;">
-                        <div class="bento-icon">⌘</div>
+                        <div class="bento-meta"><span>VARIANT CALLING</span><span>View repo ↗</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="amr-for-beginners" href="https://github.com/khushalsingh999267/amr-for-beginners" target="_blank" tabindex="-1" rel="noopener" style="width: 380px;">
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 95%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 80%;"></div>
+                            <div class="bento-big">~50</div>
+                            <div class="bento-desc">dbt tests plus 6 Dagster asset checks; recovers a planted carbapenemase trend end to end.</div>
                         </div>
-                        <div class="bento-meta"><span>ALGORITHM</span><span>// --</span></div>
-                    </div>
-                    <div class="bento-tile" style="width: 350px;">
-                        <div class="bento-icon">∞</div>
+                        <div class="bento-meta"><span>DATA QUALITY</span><span>View repo ↗</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="transcriptomics-biomarker-pipeline" href="https://github.com/khushalsingh999267/transcriptomics-biomarker-pipeline" target="_blank" tabindex="-1" rel="noopener" style="width: 380px;">
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 85%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 55%;"></div>
+                            <div class="bento-big">315 / 350</div>
+                            <div class="bento-desc">planted DE genes recovered, with leakage-safe 5-fold cross-validation for the classifier.</div>
                         </div>
-                        <div class="bento-meta"><span>SYSTEMS</span><span>// --</span></div>
-                    </div>
-                    <div class="bento-tile" style="width: 400px;">
-                        <div class="bento-icon">∆</div>
+                        <div class="bento-meta"><span>BIOMARKERS</span><span>View repo ↗</span></div>
+                    </a>
+                    <a class="bento-tile" data-repo="chipseq-analysis-pipeline" href="https://github.com/khushalsingh999267/chipseq-analysis-pipeline" target="_blank" tabindex="-1" rel="noopener" style="width: 380px;">
                         <div class="bento-title-box">
-                            <div class="bento-skeleton-line" style="width: 60%; height: 20px;"></div>
-                            <div class="bento-skeleton-line" style="width: 30%;"></div>
+                            <div class="bento-big">1 command</div>
+                            <div class="bento-desc">runs locally or on a SLURM cluster with pinned environments and a CI smoke test.</div>
                         </div>
-                        <div class="bento-meta"><span>MATH</span><span>// --</span></div>
-                    </div>
+                        <div class="bento-meta"><span>REPRODUCIBILITY</span><span>View repo ↗</span></div>
+                    </a>
                 </div>
             </div>
 
@@ -1476,7 +1576,7 @@
 
         <div class="edu-scenes">
 
-            <!-- ── NODE 1: BS Botany ── -->
+            <!-- ── NODE 1: BSc Botany ── -->
             <div class="edu-node">
                 <div class="edu-badge">🇮🇳 India · 2017–2020</div>
                 <div class="edu-orb edu-orb-1">
@@ -1537,9 +1637,9 @@
                 </div>
                 <div class="edu-info">
                     <div class="edu-year">2017 – 2020 · Step 01</div>
-                    <div class="edu-degree">BS Botany Honours</div>
+                    <div class="edu-degree">BSc (Hons) Botany · First Class</div>
                     <div class="edu-school">
-                        <img src="https://logo.clearbit.com/du.ac.in" alt="DU Logo" style="width:18px; height:18px; border-radius:3px; vertical-align:-3px; margin-right:6px; background:#fff; padding:1px;">University of Delhi · India
+                        <img onerror="this.remove()" src="https://logo.clearbit.com/du.ac.in" alt="DU Logo" style="width:18px; height:18px; border-radius:3px; vertical-align:-3px; margin-right:6px; background:#fff; padding:1px;">University of Delhi · India
                     </div>
                     <div class="edu-short-quote">"Wow, Nature is Amusing!"</div>
                     <div class="edu-hint">hover to read my story</div>
@@ -1628,9 +1728,9 @@
                 </div>
                 <div class="edu-info">
                     <div class="edu-year">2020 – 2022 · Step 02</div>
-                    <div class="edu-degree">MS Microbial Biotechnology</div>
+                    <div class="edu-degree">MSc Microbial Biotechnology · First Class</div>
                     <div class="edu-school">
-                        <img src="https://logo.clearbit.com/puchd.ac.in" alt="PU Logo" style="width:18px; height:18px; border-radius:3px; vertical-align:-3px; margin-right:6px; background:#fff; padding:1px;">Panjab University · Chandigarh, India
+                        <img onerror="this.remove()" src="https://logo.clearbit.com/puchd.ac.in" alt="PU Logo" style="width:18px; height:18px; border-radius:3px; vertical-align:-3px; margin-right:6px; background:#fff; padding:1px;">Panjab University · Chandigarh, India
                     </div>
                     <div class="edu-short-quote" style="border-left-color:rgba(59,130,246,0.4);color:#60a5fa;">"Growing the Microscopic World"</div>
                     <div class="edu-hint">hover to read my story</div>
@@ -1724,9 +1824,9 @@
                 </div>
                 <div class="edu-info" style="border-color:rgba(167,139,250,0.2);">
                     <div class="edu-year" style="color:#a78bfa;">2024 – 2025 · Step 03</div>
-                    <div class="edu-degree">MS Precision Medicine: Genomic Data Science</div>
+                    <div class="edu-degree">MSc Precision Medicine: Genomic Data Science</div>
                     <div class="edu-school">
-                        <img src="https://logo.clearbit.com/leeds.ac.uk" alt="Leeds Logo" style="width:18px; height:18px; border-radius:3px; vertical-align:-3px; margin-right:6px; background:#fff; padding:1px;">University of Leeds · Leeds, UK
+                        <img onerror="this.remove()" src="https://logo.clearbit.com/leeds.ac.uk" alt="Leeds Logo" style="width:18px; height:18px; border-radius:3px; vertical-align:-3px; margin-right:6px; background:#fff; padding:1px;">University of Leeds · Leeds, UK
                     </div>
                     <div class="edu-short-quote" style="border-left-color:rgba(167,139,250,0.4);color:#c4b5fd;">"Solving Diseases with Data"</div>
                     <div class="edu-hint">hover to read my story</div>
@@ -1745,7 +1845,7 @@
     <div class="section-head reveal">
         <div class="section-tag">Expertise</div>
         <h2 class="section-title">Technical <em>Skills.</em></h2>
-        <p class="section-sub">End-to-end capability across genomic workflows, cloud data engineering, and machine learning — built for the 2026 life-sciences stack.</p>
+        <p class="section-sub">From raw reads to tested, orchestrated data products: genomic workflows, data engineering, and statistics and ML.</p>
     </div>
 
     <div class="skills-stage">
@@ -1754,31 +1854,31 @@
         <div class="sk-card sk-tall reveal" data-neon="green">
             <!-- popup sits in upper-left on hover -->
             <div class="sk-popup">
-                <div class="sk-popup-label">Core Languages</div>
+                <div class="sk-popup-label">Core Languages · where I used them</div>
                 <div class="bars" id="skillBars">
                     <div class="bar-row">
-                        <div class="bar-meta"><span class="bar-name">Python</span><span class="bar-pct">90%</span></div>
-                        <div class="bar-track"><div class="bar-fill" data-w="90"></div></div>
+                        <div class="bar-meta"><span class="bar-name">Python</span></div>
+                        <div class="bar-used">ClinVar triage · biomarker pipeline</div>
                     </div>
                     <div class="bar-row">
-                        <div class="bar-meta"><span class="bar-name">R / Bioconductor</span><span class="bar-pct">85%</span></div>
-                        <div class="bar-track"><div class="bar-fill" data-w="85"></div></div>
+                        <div class="bar-meta"><span class="bar-name">R / Bioconductor</span></div>
+                        <div class="bar-used">Venetoclax RNA-seq · Dhaka resistome</div>
                     </div>
                     <div class="bar-row">
-                        <div class="bar-meta"><span class="bar-name">Bash / Shell</span><span class="bar-pct">82%</span></div>
-                        <div class="bar-track"><div class="bar-fill" data-w="82"></div></div>
+                        <div class="bar-meta"><span class="bar-name">Bash / Shell</span></div>
+                        <div class="bar-used">HPC jobs on ARC4 and AIRE</div>
                     </div>
                     <div class="bar-row">
-                        <div class="bar-meta"><span class="bar-name">Snakemake</span><span class="bar-pct">80%</span></div>
-                        <div class="bar-track"><div class="bar-fill" data-w="80"></div></div>
+                        <div class="bar-meta"><span class="bar-name">Snakemake / Nextflow</span></div>
+                        <div class="bar-used">ChIP-seq · ClinVar · AMR platform</div>
                     </div>
                     <div class="bar-row">
-                        <div class="bar-meta"><span class="bar-name">SQL / BigQuery</span><span class="bar-pct">78%</span></div>
-                        <div class="bar-track"><div class="bar-fill" data-w="78"></div></div>
+                        <div class="bar-meta"><span class="bar-name">SQL / PostgreSQL</span></div>
+                        <div class="bar-used">AMR platform (dbt) · retail dashboard</div>
                     </div>
                     <div class="bar-row">
-                        <div class="bar-meta"><span class="bar-name">Docker / Conda</span><span class="bar-pct">75%</span></div>
-                        <div class="bar-track"><div class="bar-fill" data-w="75"></div></div>
+                        <div class="bar-meta"><span class="bar-name">Docker / Conda</span></div>
+                        <div class="bar-used">AMR platform · ChIP-seq envs</div>
                     </div>
                 </div>
             </div>
@@ -1882,6 +1982,9 @@
                     <span class="tag tag-pulse">DESeq2</span><span class="tag tag-pulse">fastp / Trimmomatic</span>
                     <span class="tag tag-pulse">DIAMOND + MEGAN</span><span class="tag tag-pulse">SAMtools</span>
                     <span class="tag tag-pulse">bcftools</span><span class="tag tag-pulse">Snakemake / HPC</span>
+                    <span class="tag tag-pulse">Nextflow</span><span class="tag tag-pulse">bwa-mem2</span>
+                    <span class="tag tag-pulse">MACS2 / deepTools</span><span class="tag tag-pulse">Scanpy / Seurat</span>
+                    <span class="tag tag-pulse">AMR++ / KMA</span>
                 </div>
             </div>
             <div class="sk-char-area">
@@ -1936,12 +2039,13 @@
         <!-- ── CHAR 3: Cloud Engineer — Cloud Data Engineering ── -->
         <div class="sk-card reveal" data-neon="cyan">
             <div class="sk-popup">
-                <div class="sk-popup-label" style="color:#22d3ee;">Cloud Data Engineering</div>
+                <div class="sk-popup-label" style="color:#22d3ee;">Data Engineering &amp; Cloud</div>
                 <div class="tags">
-                    <span class="tag tag-cloud">Google Cloud (GCP)</span><span class="tag tag-cloud">Cloud Batch</span>
-                    <span class="tag tag-cloud">BigQuery</span><span class="tag tag-cloud">Cloud Storage</span>
-                    <span class="tag tag-cloud">ETL Pipelines</span><span class="tag tag-cloud">Slurm / HPC</span>
-                    <span class="tag tag-cloud">CI/CD</span><span class="tag tag-cloud">Git / GitHub</span>
+                    <span class="tag tag-cloud">PySpark</span><span class="tag tag-cloud">Apache Airflow</span>
+                    <span class="tag tag-cloud">Dagster</span><span class="tag tag-cloud">dbt</span>
+                    <span class="tag tag-cloud">PostgreSQL</span><span class="tag tag-cloud">Docker / Compose</span>
+                    <span class="tag tag-cloud">GitHub Actions CI</span><span class="tag tag-cloud">pytest</span>
+                    <span class="tag tag-cloud">GCP / BigQuery</span><span class="tag tag-cloud">Slurm / HPC</span>
                 </div>
             </div>
             <div class="sk-char-area">
@@ -1995,7 +2099,7 @@
                 </svg>
                 <div class="sk-base" style="background:radial-gradient(ellipse,rgba(6,182,212,0.22),transparent 70%)"></div>
             </div>
-            <div class="sk-title">Cloud Engineering <span class="sk-title-hint">· hover</span></div>
+            <div class="sk-title">Data Engineering <span class="sk-title-hint">· hover</span></div>
         </div>
 
         <!-- ── CHAR 4: ML Researcher — AI / ML & Statistics ── -->
@@ -2081,7 +2185,8 @@
                     <span class="tag">Metagenomics</span><span class="tag">WGS / WES</span>
                     <span class="tag">RNA-seq</span><span class="tag">AMR Profiling</span>
                     <span class="tag">Resistome Dynamics</span><span class="tag">scRNA-seq</span>
-                    <span class="tag">Precision Medicine</span>
+                    <span class="tag">Precision Medicine</span><span class="tag">ChIP-seq</span>
+                    <span class="tag">Clinical Variant Triage</span>
                 </div>
             </div>
             <div class="sk-char-area">
@@ -2149,7 +2254,7 @@
 
     <a class="pub-card reveal" href="https://doi.org/10.3390/microorganisms14030527" target="_blank" rel="noopener">
         <div class="pub-left">
-            <div class="pub-status">Published · 2025</div>
+            <div class="pub-status">Published · 2026</div>
 
             <div class="pub-title">
                 Operationalising Genomic Surveillance for Antimicrobial Resistance
@@ -2157,7 +2262,7 @@
             </div>
 
             <div>
-                <div class="pub-authors">Singh, K., &amp; Mitra, S. (2025)</div>
+                <div class="pub-authors">Singh, K., &amp; Mitra, S. (2026)</div>
                 <div class="pub-journal" style="margin-top:0.3rem;">Microorganisms · MDPI · Vol. 14, Issue 3, Article 527</div>
             </div>
 
@@ -2182,7 +2287,7 @@
         </div>
 
         <div class="pub-right">
-            <img src="pub_infographic_1774910148282.png" alt="AMR One Health Infographic" class="pub-img">
+            <img src="pub_infographic_1774910148282.webp" alt="AMR One Health Infographic" class="pub-img" loading="lazy">
             <div class="pub-img-overlay"></div>
         </div>
     </a>
@@ -2200,19 +2305,19 @@
         <div class="exp-card reveal" data-neon="green">
             <div class="exp-popup">
                 <div class="exp-popup-role">Data Engineer</div>
-                <div class="exp-popup-org">Alfa Masons Pte. Ltd.</div>
-                <div class="exp-popup-date">Oct 2023 – Mar 2024 · Gurugram, India</div>
+                <div class="exp-popup-org">Alfa Masons Pvt. Ltd.</div>
+                <div class="exp-popup-date">Oct 2023 – Mar 2024 · India</div>
                 <ul class="exp-bullets">
-                    <li>Engineered automated ETL pipelines (Python, BigQuery, GCP) ingesting &gt;10 GB/day, cutting manual processing time by 45%.</li>
-                    <li>Containerised pipeline steps with Docker and deployed on Google Cloud Batch, establishing reproducible and scalable cloud infrastructure.</li>
-                    <li>Applied CI/CD practices via GitHub Actions to automate testing and deployment of data workflows.</li>
+                    <li>Engineered automated ETL pipelines in Python, PySpark and Apache Airflow processing more than 10 GB of structured and semi-structured batch data daily, cutting manual preparation time by 45%.</li>
+                    <li>Replaced manual Excel-based ingestion with reliable automated workflows into cloud infrastructure.</li>
+                    <li>Wrote maintainable, production-minded code with reliable scheduled runs and stakeholder-ready outputs.</li>
                 </ul>
                 <div class="tags">
                     <span class="tag tag-cloud" style="border-color:rgba(16,185,129,0.3);color:#6ee7b7;">Python</span>
-                    <span class="tag tag-cloud" style="border-color:rgba(16,185,129,0.3);color:#6ee7b7;">GCP</span>
-                    <span class="tag tag-cloud" style="border-color:rgba(16,185,129,0.3);color:#6ee7b7;">BigQuery</span>
-                    <span class="tag tag-cloud" style="border-color:rgba(16,185,129,0.3);color:#6ee7b7;">Docker</span>
-                    <span class="tag tag-cloud" style="border-color:rgba(16,185,129,0.3);color:#6ee7b7;">CI/CD</span>
+                    <span class="tag tag-cloud" style="border-color:rgba(16,185,129,0.3);color:#6ee7b7;">PySpark</span>
+                    <span class="tag tag-cloud" style="border-color:rgba(16,185,129,0.3);color:#6ee7b7;">Airflow</span>
+                    <span class="tag tag-cloud" style="border-color:rgba(16,185,129,0.3);color:#6ee7b7;">ETL</span>
+                    <span class="tag tag-cloud" style="border-color:rgba(16,185,129,0.3);color:#6ee7b7;">Cloud</span>
                 </div>
             </div>
             <div class="sk-char-area">
@@ -2249,12 +2354,13 @@
         <!-- Card 2: Data Analyst -->
         <div class="exp-card reveal" data-neon="blue">
             <div class="exp-popup">
-                <div class="exp-popup-role">Data Analyst</div>
-                <div class="exp-popup-org">Paper Town Capitals Pte. Ltd.</div>
+                <div class="exp-popup-role">Data Analyst Intern</div>
+                <div class="exp-popup-org">Paper Town Capitals Pvt. Ltd.</div>
                 <div class="exp-popup-date">Aug 2022 – Sep 2023 · India</div>
                 <ul class="exp-bullets">
-                    <li>Built real-time financial data pipelines in Python and SQL, reducing memory overhead by 60% through optimised ingestion architecture.</li>
-                    <li>Delivered interactive Power BI and ggplot2 dashboards translating raw market data into executive-level trend insights.</li>
+                    <li>Built near real-time market data collection pipelines in Python, cutting memory usage by 60% and speeding up time-sensitive analysis.</li>
+                    <li>Consolidated and cleaned raw data from multiple financial trading platforms using SQL.</li>
+                    <li>Delivered interactive Power BI and ggplot2 dashboards that surfaced market trends for non-technical decision-makers.</li>
                 </ul>
                 <div class="tags">
                     <span class="tag tag-pulse" style="border-color:rgba(59,130,246,0.3);color:#93c5fd;">Python</span>
@@ -2295,79 +2401,86 @@
                 </svg>
                 <div class="sk-base"></div>
             </div>
-            <div class="sk-title">Data Analyst <span class="sk-title-hint">· hover details</span></div>
+            <div class="sk-title">Data Analyst Intern <span class="sk-title-hint">· hover details</span></div>
         </div>
     </div>
 
 </div>
 
-<!-- ═══ PROCESS ═══ -->
-<div class="process-wrap" id="process">
-    <div class="process-bg">
-        <img src="https://picsum.photos/seed/dnaprocess/1600/800" alt="" class="process-bg-img">
+<!-- ═══ INTERACTIVE LAB ═══ -->
+<div class="section" id="lab">
+    <div class="section-head reveal">
+        <div class="section-tag">Interactive Lab</div>
+        <h2 class="section-title">Inside the <em>pipelines.</em></h2>
+        <p class="section-sub">Every project on my CV, stage by stage. Pick a project, then click a stage to see what it does, which tools run it, and how its output is checked.</p>
     </div>
-    <div class="process-inner">
-        <div class="process-left reveal">
-            <div class="section-tag" style="margin-bottom:1rem;">Methodology</div>
-            <h2 class="process-title">
-                The Architecture<br>
-                <em>of Data.</em>
-            </h2>
-            <p class="process-desc">
-                A deliberate, reproducible approach to every analysis.
-                Each pipeline is treated as a scientific instrument — precision-built,
-                containerised, and validated from raw reads to biological insight.
-            </p>
+    <div class="lab reveal">
+        <div class="lab-tabs" id="labTabs"></div>
+        <div class="lab-body">
+            <ol class="lab-flow" id="labFlow" aria-label="Pipeline stages"></ol>
+            <div class="lab-detail" id="labDetail" aria-live="polite"></div>
         </div>
-
-        <div class="process-steps reveal">
-            <div class="process-step">
-                <div class="step-num">01</div>
-                <div>
-                    <div class="step-title">Data Acquisition & QC</div>
-                    <div class="step-desc">SRA ingestion, adapter trimming (fastp), host decontamination (Hostile), and MultiQC aggregation across all samples.</div>
-                </div>
-            </div>
-            <div class="process-step">
-                <div class="step-num">02</div>
-                <div>
-                    <div class="step-title">Taxonomic & Functional Profiling</div>
-                    <div class="step-desc">Kraken2/Bracken for classification, MetaPhlAn-4 for strain-level profiling, DIAMOND + MEGAN for AMR gene annotation.</div>
-                </div>
-            </div>
-            <div class="process-step">
-                <div class="step-num">03</div>
-                <div>
-                    <div class="step-title">Statistical Analysis</div>
-                    <div class="step-desc">Alpha/Beta diversity (Shannon, Bray-Curtis), NMDS ordination, and resistome dynamics modelling using R/vegan.</div>
-                </div>
-            </div>
-            <div class="process-step">
-                <div class="step-num">04</div>
-                <div>
-                    <div class="step-title">Cloud Deployment</div>
-                    <div class="step-desc">YAML-configurable Snakemake workflows containerised with Conda/Docker, parallelised on Google Cloud Batch or Slurm HPC.</div>
-                </div>
-            </div>
+        <div class="lab-foot">
+            <span id="labSummary"></span>
+            <a id="labRepo" href="#" target="_blank" rel="noopener">Open the repository ↗</a>
         </div>
     </div>
 </div>
 
+<!-- ═══ SANDBOXES ═══ -->
+<div class="section" id="sandbox">
+    <div class="section-head reveal">
+        <div class="section-tag">Try it in your browser</div>
+        <h2 class="section-title">Real outputs, <em>live.</em></h2>
+        <p class="section-sub">Query the tables my pipelines produced and browse the reads and variant calls they made. Everything runs in your browser; nothing to install.</p>
+    </div>
 
-<!-- ═══ RESEARCH & PROJECTS ═══ -->
+    <div class="sb reveal">
+        <div class="sb-head">
+            <div>
+                <h3 class="sb-title">SQL playground</h3>
+                <p class="sb-desc">DuckDB running in your browser over 8 tables: the dbt marts from the AMR platform's synthetic spike-in demo run, and hap.py results from the germline pipeline's full chr20 run and its test window.</p>
+            </div>
+            <button type="button" class="btn-primary sb-btn" id="sqlInit">Start the SQL engine</button>
+        </div>
+        <div class="sb-chips" id="sqlPresets" aria-label="Example queries"></div>
+        <textarea id="sqlBox" class="sb-sql" spellcheck="false" aria-label="SQL query" rows="9"></textarea>
+        <div class="sb-bar">
+            <span id="sqlStatus" class="sb-status">The engine downloads only when you start it.</span>
+            <button type="button" class="btn-ghost sb-btn" id="sqlRun" disabled>Run query (Ctrl+Enter)</button>
+        </div>
+        <div id="sqlOut" class="sb-out" aria-live="polite"></div>
+        <p class="sb-foot">Tables: amr_dim_sites, amr_dim_samples, amr_fct_gene_abundance, amr_mart_arg_by_site_over_time, amr_mart_gene_trends, germline_happy_summary, germline_errors_by_stratum, germline_test_prioritised. CSVs are in <a href="https://github.com/khushalsingh999267/khushalsingh999267.github.io/tree/master/data" target="_blank" rel="noopener">/data</a>.</p>
+    </div>
+
+    <div class="sb reveal">
+        <div class="sb-head">
+            <div>
+                <h3 class="sb-title">Genome browser</h3>
+                <p class="sb-desc">IGV.js on the germline pipeline's test run: GIAB HG002 reads at about 12x over a 400 kb window of GRCh38 chr20 around ASXL1 (coordinates start at 1), with the bcftools calls and hap.py's verdict on each one against the truth set.</p>
+            </div>
+            <button type="button" class="btn-primary sb-btn" id="igvInit">Open the genome browser</button>
+        </div>
+        <div class="sb-chips" id="igvLoci" aria-label="Loci to visit"></div>
+        <p id="igvNote" class="sb-note"></p>
+        <div id="igvBox" class="sb-igv"><div class="sb-igv-empty">Choose a locus or open the browser. It loads about 3.5 MB of real data.</div></div>
+        <div class="sb-bar"><span id="igvStatus" class="sb-status">In the hap.py track, TP = matches the truth set, FP = false call, FN = missed.</span></div>
+    </div>
+</div>
+
 <div class="section" id="research">
     <div class="section-head reveal">
         <div class="section-tag">All Work</div>
         <h2 class="section-title">Research & <em>Projects.</em></h2>
-        <p class="section-sub">Five projects spanning metagenomic AMR surveillance, cancer genomics, cloud pipeline engineering, and health data analytics.</p>
+        <p class="section-sub">Research and builds spanning metagenomic AMR surveillance, transcriptomics, pipeline engineering and data engineering. More on <a href="https://github.com/khushalsingh999267" target="_blank" rel="noopener" style="color:var(--accent)">GitHub</a>.</p>
     </div>
 
     <div class="proj-filters reveal">
         <button class="pf-btn active" data-filter="all">All</button>
         <button class="pf-btn" data-filter="metagenomics">Metagenomics</button>
-        <button class="pf-btn" data-filter="cancer">Cancer Genomics</button>
+        <button class="pf-btn" data-filter="transcriptomics">Transcriptomics</button>
         <button class="pf-btn" data-filter="pipeline">Pipelines</button>
-        <button class="pf-btn" data-filter="health">Health & Data</button>
+        <button class="pf-btn" data-filter="data">Data Engineering</button>
     </div>
 
     <div class="proj-grid">
@@ -2382,22 +2495,22 @@
                     <span class="proj-yr">2025</span>
                 </div>
                 <div class="proj-title">Metagenomic AMR Surveillance — Dhaka Slums</div>
-                <p class="proj-summary">Led a longitudinal study analysing gut microbiomes from 186 samples across Dhaka slum communities to track antimicrobial resistance gene dynamics. Advanced alpha/beta diversity analyses (NMDS, Bray-Curtis) uncovered microbiome resilience patterns and the measurable impact of unregulated antibiotic use on resistome composition.</p>
+                <p class="proj-summary">Longitudinal gut resistome study of healthy adults in Dhaka: 111 stool samples (~200 GB), now extending to 186 samples from 62 volunteers. Found unexpected resilience, with median Shannon diversity up 0.21 (p = 0.0025) and Blastocystis eliminated in exposed individuals. Published in MDPI Microorganisms (2026).</p>
                 <div class="proj-stack">
                     <span class="proj-tag">Kraken2</span><span class="proj-tag">MetaPhlAn4</span>
-                    <span class="proj-tag">DIAMOND / CARD</span><span class="proj-tag">R / vegan</span><span class="proj-tag">Snakemake</span>
+                    <span class="proj-tag">AMR++ / DIAMOND</span><span class="proj-tag">R / vegan</span><span class="proj-tag">Snakemake</span>
                 </div>
                 <div class="proj-arrow">View Dissertation ↗</div>
             </div>
             <div class="proj-card-img-wrap">
-                <img src="amr_dhaka_banner_1774910076805.png" alt="AMR Metagenomics" class="proj-card-img">
+                <img src="amr_dhaka_banner_1774910076805.webp" alt="AMR Metagenomics" class="proj-card-img" loading="lazy">
             </div>
         </a>
 
         <!-- 2 — RNA-Seq (flip) -->
-        <a class="proj-card flip reveal" data-cat="cancer" href="#" target="_blank">
+        <a class="proj-card flip reveal" data-cat="transcriptomics" href="https://github.com/khushalsingh999267/RNA-seq-Analysis-of-Venetoclax-Resistance-in-Mantle-Cell-Lymphoma-HBL-2-Cells" target="_blank" rel="noopener">
             <div class="proj-card-img-wrap">
-                <img src="rnaseq_banner_1774910090775.png" alt="RNA-Seq" class="proj-card-img">
+                <img src="rnaseq_banner_1774910090775.webp" alt="RNA-Seq" class="proj-card-img" loading="lazy">
             </div>
             <div class="proj-card-body">
                 <div class="proj-num">02</div>
@@ -2406,75 +2519,75 @@
                     <span class="proj-yr">2025</span>
                 </div>
                 <div class="proj-title">RNA-Seq: Venetoclax Resistance in MCL</div>
-                <p class="proj-summary">Differential expression analysis of RNA-Seq data from venetoclax-treated Mantle Cell Lymphoma cell lines on Leeds HPC ARC4. Identified resistance-associated gene signatures and BCL-2 pathway alterations using DESeq2 and gene ontology enrichment.</p>
+                <p class="proj-summary">Sensitive vs resistant HBL-2 lymphoma cells through Trim Galore, Salmon (GENCODE v44), tximport and DESeq2 on the ARC4 HPC cluster. Found BCL2, the drug's target, about 5x lower in resistant cells and near loss of pro-apoptotic NOXA, with MCL1 unchanged.</p>
                 <div class="proj-stack">
                     <span class="proj-tag">DESeq2</span><span class="proj-tag">Salmon</span>
-                    <span class="proj-tag">Trimmomatic</span><span class="proj-tag">R / Bioconductor</span><span class="proj-tag">HPC ARC4</span>
+                    <span class="proj-tag">clusterProfiler</span><span class="proj-tag">R / Bioconductor</span><span class="proj-tag">HPC ARC4</span>
                 </div>
                 <div class="proj-arrow">View Project ↗</div>
             </div>
         </a>
 
         <!-- 3 — Pipeline -->
-        <a class="proj-card reveal" data-cat="pipeline" href="#" target="_blank">
+        <a class="proj-card reveal" data-cat="pipeline" href="https://doi.org/10.3390/microorganisms14030527" target="_blank" rel="noopener">
             <div class="proj-card-body">
                 <div class="proj-num">03</div>
                 <div class="proj-card-top">
                     <span class="proj-cat">Pipeline Engineering</span>
                     <span class="proj-yr">2025</span>
                 </div>
-                <div class="proj-title">Production-Ready Metagenomic Profiling Pipeline</div>
-                <p class="proj-summary">Engineered a containerised, highly-parallelised Snakemake workflow for gut resistome profiling across ~200 GB of Illumina paired-end data. Covers SRA ingestion, host decontamination (Hostile), taxonomic classification, and AMR annotation — deployed reproducibly on GCP Batch and Slurm HPC via YAML configuration.</p>
+                <div class="proj-title">Metagenomic Resistome Profiling Pipeline</div>
+                <p class="proj-summary">The automated Snakemake workflow behind the Dhaka study: QC, host depletion, Kraken2/Bracken and MetaPhlAn4 profiling, and AMR gene quantification across ~200 GB of paired-end Illumina data, parallelised with Slurm on the AIRE HPC cluster and config-driven for new cohorts.</p>
                 <div class="proj-stack">
-                    <span class="proj-tag">Snakemake</span><span class="proj-tag">GCP Batch</span>
-                    <span class="proj-tag">Docker / Conda</span><span class="proj-tag">Hostile</span><span class="proj-tag">Python / Bash</span>
+                    <span class="proj-tag">Snakemake</span><span class="proj-tag">Slurm / AIRE HPC</span>
+                    <span class="proj-tag">Conda</span><span class="proj-tag">Hostile</span><span class="proj-tag">Python / Bash</span>
                 </div>
-                <div class="proj-arrow">View Pipeline ↗</div>
+                <div class="proj-arrow">View Publication ↗</div>
             </div>
             <div class="proj-card-img-wrap">
-                <img src="pipeline_banner_1774910102383.png" alt="Pipeline" class="proj-card-img">
+                <img src="pipeline_banner_1774910102383.webp" alt="Pipeline" class="proj-card-img" loading="lazy">
             </div>
         </a>
 
-        <!-- 4 — Health Analytics (flip) -->
-        <a class="proj-card flip reveal" data-cat="health" href="#" target="_blank">
+        <!-- 4 — Gut microbiome & colon ageing (flip) -->
+        <a class="proj-card flip reveal" data-cat="transcriptomics" href="https://github.com/khushalsingh999267/gut-microbiome-and-colon-ageing" target="_blank" rel="noopener">
             <div class="proj-card-img-wrap">
-                <img src="pubhealth_banner_1774910114949.png" alt="Public Health" class="proj-card-img">
+                <img src="pubhealth_banner_1774910114949.webp" alt="Gut microbiome and colon ageing" class="proj-card-img" loading="lazy">
             </div>
             <div class="proj-card-body">
                 <div class="proj-num">04</div>
                 <div class="proj-card-top">
-                    <span class="proj-cat">Health & Data</span>
-                    <span class="proj-yr">2024</span>
+                    <span class="proj-cat">Transcriptomics</span>
+                    <span class="proj-yr">2026</span>
                 </div>
-                <div class="proj-title">Public Health Data Engineering Platform</div>
-                <p class="proj-summary">Developed automated ETL pipelines ingesting &gt;10 GB/day of public health records via Python and Google Cloud, cutting manual processing time by 45%. Containerised each step with Docker for reproducibility and built Power BI dashboards for disease trend monitoring — demonstrating end-to-end DataOps capability.</p>
+                <div class="proj-title">Gut Microbiome &amp; Colon Ageing (GSE278548)</div>
+                <p class="proj-summary">Snakemake RNA-seq pipeline comparing conventional and germ-free mice across age groups, with PyDESeq2, PCoA, GSEA and an interactive Streamlit dashboard. Showed microbial status, not age, drives colon gene expression, with Reg3b and Reg3g up and butyrate metabolism enriched.</p>
                 <div class="proj-stack">
-                    <span class="proj-tag">Python</span><span class="proj-tag">Google Cloud</span>
-                    <span class="proj-tag">BigQuery</span><span class="proj-tag">Docker</span><span class="proj-tag">Power BI</span>
+                    <span class="proj-tag">Snakemake</span><span class="proj-tag">PyDESeq2</span>
+                    <span class="proj-tag">GSEA</span><span class="proj-tag">scikit-bio</span><span class="proj-tag">Streamlit</span>
                 </div>
                 <div class="proj-arrow">View Project ↗</div>
             </div>
         </a>
 
-        <!-- 5 — Market Analytics -->
-        <a class="proj-card reveal" data-cat="health" href="#" target="_blank">
+        <!-- 5 — Retail intelligence -->
+        <a class="proj-card reveal" data-cat="data" href="https://github.com/khushalsingh999267/retail-intelligence-dashboard" target="_blank" rel="noopener">
             <div class="proj-card-body">
                 <div class="proj-num">05</div>
                 <div class="proj-card-top">
                     <span class="proj-cat">Data Engineering</span>
-                    <span class="proj-yr">2023</span>
+                    <span class="proj-yr">2026</span>
                 </div>
-                <div class="proj-title">Financial Data Pipelines & Analytics</div>
-                <p class="proj-summary">Built high-throughput financial data pipelines processing real-time market signals, reducing memory overhead by 60% through an optimised ingestion architecture. Delivered interactive ggplot2 and Power BI dashboards for trend analysis — applying production-grade DataOps practices transferable directly to large-scale genomic data workflows.</p>
+                <div class="proj-title">Retail Strategic Intelligence Dashboard</div>
+                <p class="proj-summary">Ingestion pipeline from CSV into SQLite, engineered sales, season and marketing features, ABC segmentation of 3,000+ products and an interactive Streamlit dashboard. Showed the top 27% of products drive 80% of revenue and the top 5 suppliers 60%.</p>
                 <div class="proj-stack">
-                    <span class="proj-tag">Python</span><span class="proj-tag">R / ggplot2</span>
-                    <span class="proj-tag">SQL</span><span class="proj-tag">Power BI</span>
+                    <span class="proj-tag">Python</span><span class="proj-tag">SQL / SQLite</span>
+                    <span class="proj-tag">pandas</span><span class="proj-tag">Streamlit</span><span class="proj-tag">Plotly</span>
                 </div>
                 <div class="proj-arrow">View Project ↗</div>
             </div>
             <div class="proj-card-img-wrap">
-                <img src="market_banner_1774910132864.png" alt="Data Engineering" class="proj-card-img">
+                <img src="market_banner_1774910132864.webp" alt="Data Engineering" class="proj-card-img" loading="lazy">
             </div>
         </a>
 
@@ -2489,15 +2602,21 @@
     </div>
     <div class="contact-grid">
         <div class="contact-card reveal">
-            <h3 class="contact-headline">Open to roles in<br><em>genomics & data engineering.</em></h3>
+            <h3 class="contact-headline">Open to bioinformatics<br><em>&amp; data engineering roles.</em></h3>
             <p class="contact-desc">
-                MSc graduate from Leeds. Seeking bioinformatics research, genomic data science,
-                or cloud data engineering roles — particularly in healthcare, life sciences,
-                and public health. Experienced building end-to-end pipelines from raw reads to production GCP infrastructure.
+                MSc Precision Medicine (Genomic Data Science), University of Leeds. Looking for bioinformatics engineer
+                and data engineer roles in healthcare, life sciences and public health, building tested pipelines
+                from raw reads to the databases and dashboards people use.
             </p>
             <div class="contact-links">
-                <a href="mailto:khushalsing.2209@gmail.com" class="cl">
-                    <div class="cl-icon">✉</div>khushalsing.2209@gmail.com
+                <div class="cl-row">
+                    <a href="mailto:khushalsingh.2209@gmail.com" class="cl">
+                        <div class="cl-icon">✉</div>khushalsingh.2209@gmail.com
+                    </a>
+                    <button type="button" class="copy-btn" data-copy="khushalsingh.2209@gmail.com" aria-label="Copy email address">Copy</button>
+                </div>
+                <a href="https://github.com/khushalsingh999267" target="_blank" rel="noopener" class="cl">
+                    <div class="cl-icon">⌘</div>github.com/khushalsingh999267
                 </a>
                 <a href="https://www.linkedin.com/in/khushal99" target="_blank" class="cl">
                     <div class="cl-icon">in</div>linkedin.com/in/khushal99
@@ -2505,7 +2624,7 @@
                 <a href="tel:+447823599646" class="cl">
                     <div class="cl-icon">☎</div>+44 7823 599 646
                 </a>
-                <a href="cvs/Khushal-CV.pdf" target="_blank" class="cl">
+                <a href="cvs/Khushal_Singh_CV.pdf" target="_blank" class="cl">
                     <div class="cl-icon">↓</div>Download Resume (PDF)
                 </a>
             </div>
@@ -2517,20 +2636,20 @@
                     <div class="avail-label">Availability</div>
                 </div>
                 <div class="avail-text">Available Now</div>
-                <div class="avail-sub">Open to full-time and research positions in Genomic Data Science, Cloud Bioinformatics, and Data Engineering — particularly in precision medicine and public health.</div>
+                <div class="avail-sub">Based in Leeds, UK, with the right to work on a UK Graduate visa (valid to February 2028). Open to full-time bioinformatics engineer, data engineer and genomic data science roles.</div>
             </div>
             <div class="refs-card reveal">
                 <div class="refs-label">Academic References</div>
                 <div class="ref-item">
-                    <div class="ref-name">Dr. Suparna Mitra</div>
-                    <div class="ref-role">Lecturer in Bioinformatics · University of Leeds</div>
+                    <div class="ref-name">Dr Suparna Mitra</div>
+                    <div class="ref-role">Lecturer in Bioinformatics (Microbiomics) · University of Leeds</div>
                 </div>
                 <div class="ref-item">
-                    <div class="ref-name">Dr. Mark Iles</div>
+                    <div class="ref-name">Dr Mark Iles</div>
                     <div class="ref-role">Associate Professor · University of Leeds</div>
                 </div>
                 <div class="ref-item">
-                    <div class="ref-name">Dr. Rachana Singh</div>
+                    <div class="ref-name">Dr Rachana Singh</div>
                     <div class="ref-role">Chairperson, Microbial Biotechnology · Panjab University</div>
                 </div>
             </div>
@@ -2540,7 +2659,7 @@
 
 <!-- ═══ FOOTER ═══ -->
 <footer>
-    <div class="ft">© 2026 <em>Khushal Singh</em> · Genomic Data Scientist · Leeds, UK</div>
+    <div class="ft">© 2026 <em>Khushal Singh</em> · Bioinformatics &amp; Data Engineering · Leeds, UK</div>
     <div class="ft" style="text-align:right;">
         <em>Genomic</em> Data Science. <span style="color:var(--tm)">Built with care.</span>
     </div>
@@ -2549,7 +2668,7 @@
 <!-- ═══ SCRIPTS ═══ -->
 <script>
 // ── ROLE CYCLING
-const ROLES = ['AMR Surveillance','Genomic Data Science','Pipeline Engineering','Cloud Data Engineering','Bioinformatics'];
+const ROLES = ['Bioinformatics Engineering','Data Engineering','Reproducible Pipelines','Clinical Genomics','AMR Surveillance'];
 let ri = 0;
 const roleEl = document.getElementById('roleText');
 if (roleEl) {
@@ -2628,6 +2747,16 @@ document.querySelectorAll('.pf-btn').forEach(btn => {
     const canvas   = document.getElementById('spiral-canvas');
     const enterBtn = document.getElementById('enter-btn');
     if (!intro || !canvas || !enterBtn) return;
+    const skipIntro = typeof gsap === 'undefined' || location.hash ||
+        sessionStorage.getItem('introSeen') ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    try { sessionStorage.setItem('introSeen', '1'); } catch (e) {}
+    if (skipIntro) {
+        intro.style.display = 'none';
+        document.querySelectorAll('.hero-eyebrow,.hero-title,.hero-sub,.hero-bio,.hero-actions,.hero-socials,.hero-right')
+            .forEach(el => { el.style.opacity = '1'; });
+        return;
+    }
 
     const ctx = canvas.getContext('2d');
     const dpr = window.devicePixelRatio || 1;
@@ -2706,9 +2835,12 @@ document.querySelectorAll('.pf-btn').forEach(btn => {
 
     const obj={t:0};
     tween=gsap.to(obj,{t:1,duration:15,ease:'none',repeat:-1,onUpdate(){animTime=obj.t;render();}});
-    setTimeout(()=>enterBtn.classList.add('visible'),2500);
+    setTimeout(()=>enterBtn.classList.add('visible'),700);
+    const autoExit = setTimeout(()=>exitIntro(),3200);
 
     function exitIntro() {
+        if (killed) return;
+        clearTimeout(autoExit);
         killed=true;
         if(tween){tween.kill();tween=null;}
         /* fade canvas to transparent so no black flash through */
@@ -2733,5 +2865,59 @@ document.querySelectorAll('.pf-btn').forEach(btn => {
     }
 })();
 </script>
+<script>
+// ── GITHUB FRESHNESS: "updated N days ago" on Notebook tiles (falls back silently)
+(function () {
+    const tiles = document.querySelectorAll('.bento-tile[data-repo]');
+    if (!tiles.length) return;
+    function ago(iso) {
+        const d = Math.floor((Date.now() - new Date(iso).getTime()) / 86400000);
+        if (d <= 0) return 'updated today';
+        if (d === 1) return 'updated yesterday';
+        if (d < 31) return 'updated ' + d + ' days ago';
+        const m = Math.floor(d / 30);
+        return 'updated ' + m + (m === 1 ? ' month ago' : ' months ago');
+    }
+    function apply(map) {
+        tiles.forEach(t => {
+            const iso = map[t.dataset.repo];
+            if (!iso || t.querySelector('.bento-fresh')) return;
+            const s = document.createElement('div');
+            s.className = 'bento-fresh';
+            s.textContent = '● ' + ago(iso);
+            t.querySelector('.bento-title-box').appendChild(s);
+        });
+    }
+    try {
+        const cached = JSON.parse(sessionStorage.getItem('ghPushed') || 'null');
+        if (cached) return apply(cached);
+    } catch (e) {}
+    fetch('https://api.github.com/users/khushalsingh999267/repos?per_page=100&sort=pushed')
+        .then(r => r.ok ? r.json() : Promise.reject(r.status))
+        .then(list => {
+            const map = {};
+            list.forEach(r => { map[r.name] = r.pushed_at; });
+            try { sessionStorage.setItem('ghPushed', JSON.stringify(map)); } catch (e) {}
+            apply(map);
+        })
+        .catch(() => {});
+})();
+
+// ── COPY EMAIL
+document.querySelectorAll('.copy-btn').forEach(b => b.addEventListener('click', () => {
+    const done = () => { b.textContent = 'Copied'; b.classList.add('copied'); setTimeout(() => { b.textContent = 'Copy'; b.classList.remove('copied'); }, 1600); };
+    if (navigator.clipboard) navigator.clipboard.writeText(b.dataset.copy).then(done, () => {});
+}));
+
+// ── HERO VIDEO: pause when off screen
+(function () {
+    const v = document.querySelector('.hero-video');
+    if (!v || !('IntersectionObserver' in window)) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); return; }
+    new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) v.play().catch(() => {}); else v.pause(); }), { threshold: 0.1 }).observe(v);
+})();
+</script>
+<script src="js/lab.js"></script>
+<script src="js/sandbox.js"></script>
 </body>
 </html>
